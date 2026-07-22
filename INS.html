@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parah Malon Samson - INS205</title>
+
+    <style>
+        /* -------------------------------------------------------
+           Reset: clear out browser defaults so the page looks
+           consistent across Chrome, Firefox, Edge, etc.
+        ------------------------------------------------------- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* -------------------------------------------------------
+           Body: set the base font, background colour and a
+           comfortable reading line-height for all text on page.
+        ------------------------------------------------------- */
+        body {
+            font-family: Georgia, 'Times New Roman', serif;
+            background-color: #f4f4f0;
+            color: #222;
+            line-height: 1.8;
+        }
+
+        /* -------------------------------------------------------
+           Header: the top banner area that holds the main h1.
+           Dark background with light text to make it stand out
+           clearly from the rest of the page content below.
+        ------------------------------------------------------- */
+        header {
+            background-color: #1a1a2e;
+            padding: 50px 20px;
+            text-align: center;
+        }
+
+        /* -------------------------------------------------------
+           h1: the main page heading. Centered via the parent
+           header's text-align. Uses a larger font size and a
+           light colour to contrast against the dark header bg.
+        ------------------------------------------------------- */
+        h1 {
+            font-size: 2.6rem;
+            color: #e0e0f0;
+            letter-spacing: 2px;
+            font-weight: bold;
+        }
+
+        /* -------------------------------------------------------
+           Subtitle under the h1: smaller, muted text that gives
+           context about the course without competing with the
+           main heading visually.
+        ------------------------------------------------------- */
+        header p {
+            color: #a0a8c0;
+            font-size: 1rem;
+            margin-top: 10px;
+            letter-spacing: 1px;
+        }
+
+        /* -------------------------------------------------------
+           Main container: wraps all the section elements and
+           keeps the content from stretching too wide on large
+           screens. Centered with auto left and right margins.
+        ------------------------------------------------------- */
+        main {
+            max-width: 820px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        /* -------------------------------------------------------
+           Section: each section gets a white card look with
+           a subtle shadow so sections feel like separate blocks
+           rather than one continuous wall of text.
+        ------------------------------------------------------- */
+        section {
+            background-color: #ffffff;
+            border-radius: 6px;
+            padding: 36px 40px;
+            margin-bottom: 30px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+        }
+
+        /* -------------------------------------------------------
+           Section headings (h2): each section has a heading
+           that uses a bottom border to visually separate the
+           heading from the content beneath it.
+        ------------------------------------------------------- */
+        section h2 {
+            font-size: 1.4rem;
+            color: #1a1a2e;
+            margin-bottom: 16px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #e0e0f0;
+            letter-spacing: 0.5px;
+        }
+
+        /* -------------------------------------------------------
+           Paragraph text inside sections: standard readable
+           size with enough line spacing so it doesn't feel
+           cramped when there are multiple lines of text.
+        ------------------------------------------------------- */
+        section p {
+            font-size: 1rem;
+            color: #333;
+            margin-bottom: 12px;
+        }
+
+        /* -------------------------------------------------------
+           Strong tags inside paragraphs: used for labels like
+           "Name:", "Department:" etc. Makes them bold so the
+           label and value pair is easy to scan at a glance.
+        ------------------------------------------------------- */
+        section p strong {
+            color: #1a1a2e;
+        }
+
+        /* -------------------------------------------------------
+           Contact section button wrapper: centers the button
+           inside the contact section block.
+        ------------------------------------------------------- */
+        .contact-btn-wrapper {
+            margin-top: 20px;
+            text-align: center;
+        }
+
+        /* -------------------------------------------------------
+           Send Email button: styled as a solid button using an
+           anchor tag with mailto. The background colour here is
+           a placeholder — Task 3 script will override it using
+           a hash of the matriculation number at runtime.
+        ------------------------------------------------------- */
+        #send-btn {
+            display: inline-block;
+            padding: 12px 36px;
+            background-color: #1a1a2e; /* will be overridden by Task 3 script */
+            color: #ffffff;
+            text-decoration: none;
+            border-radius: 4px;
+            font-size: 1rem;
+            font-family: Georgia, serif;
+            letter-spacing: 0.5px;
+            border: none;
+            cursor: pointer;
+            transition: opacity 0.2s ease;
+        }
+
+        /* -------------------------------------------------------
+           Button hover state: slight opacity drop to give
+           visual feedback when the user hovers over it.
+        ------------------------------------------------------- */
+        #send-btn:hover {
+            opacity: 0.85;
+        }
+
+        /* -------------------------------------------------------
+           Footer: sits at the very bottom of the page. Small
+           text, muted colour, centered. Just a closing note.
+        ------------------------------------------------------- */
+        footer {
+            text-align: center;
+            padding: 24px 20px;
+            font-size: 0.85rem;
+            color: #888;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- -------------------------------------------------------
+         Header: contains the main h1 heading and a short
+         subtitle. This is the first thing a visitor sees.
+    ------------------------------------------------------- -->
+    <header>
+        <h1>Parah Malon Samson</h1>
+        <p>INS205 &mdash; Static Web Application Assessment</p>
+    </header>
+
+    <main>
+
+        <!-- -------------------------------------------------------
+             Task 2 - Section 1: Personal introduction.
+             Contains full name, department, matric number and level
+             as required. Extra details added to make it unique.
+        ------------------------------------------------------- -->
+        <section id="about">
+            <h2>About Me</h2>
+            <p><strong>Full Name:</strong> Parah Malon Samson</p>
+            <p><strong>Department:</strong> Information and Communication Technology</p>
+            <p><strong>Matriculation Number:</strong> UJ/NS/2024/0157</p>
+            <p><strong>Level:</strong> 100 Level</p>
+            <p><strong>Faculty:</strong> Natural Sciences</p>
+            <p>
+                I am a second-year student at the University of Jos with a strong interest in technology
+                and how it shapes the way people access and share information. I am a rust developer with hands 
+                on experince writing system-level code, and i enjoy problem-solving
+                across web Technologies, networking, and system design.
+                outside of academics, i keep up with emerging tech trends and enjoy finding
+                practical ways to apply both my programming slills and academic knowledge
+                to real world situations.
+            </p>
+        </section>
+
+        <!-- -------------------------------------------------------
+             Task 2 - Section 2: What the page is about and which
+             course it relates to. Extended with personal context.
+        ------------------------------------------------------- -->
+        <section id="about-page">
+            <h2>About This Page</h2>
+            <p>
+                This page was built as part of the <strong>INS205</strong> course &mdash;
+                Introduction to Internet and Web Technologies &mdash; offered in the Department
+                of Information and Communication Technology, University of Jos.
+            </p>
+            <p>
+                The goal of this assessment is to demonstrate the ability to write a valid,
+                well-structured HTML5 document styled with pure CSS, without relying on any
+                external frameworks or libraries. Every line of code on this page was written
+                by hand to reflect a clear understanding of how HTML and CSS work together
+                to produce a functional, readable web page.
+            </p>
+            <p>
+                The page covers basic structural elements like headings, sections, paragraphs
+                and a working mailto link, all styled from scratch using a single internal
+                stylesheet.
+            </p>
+        </section>
+
+        <!-- -------------------------------------------------------
+             Task 2 - Contact section: contains a working mailto
+             anchor styled as a button. The id "send-btn" is required
+             by the Task 3 script so it can apply the colour.
+        ------------------------------------------------------- -->
+        <section id="contact">
+            <h2>Contact</h2>
+            <p>
+                Feel free to reach out to me through my university email address.
+                Clicking the button below will open your default email client with
+                my address already filled in.
+            </p>
+            <div class="contact-btn-wrapper">
+                <!-- mailto uses university email format as instructed -->
+                <a id="send-btn" href="mailto:uj/ns/2024/0157@unijos.edu.ng">Send Email</a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- -------------------------------------------------------
+         Footer: simple closing credit at the bottom of the page.
+    ------------------------------------------------------- -->
+    <footer>
+        <p>&copy; 2025 Parah Malon Samson &mdash; University of Jos</p>
+    </footer>
+
+    <!-- -------------------------------------------------------
+         Task 3: Script provided by the lecturer, pasted exactly
+         as instructed. Only the matric value has been changed
+         to UJ/NS/2024/0157. Nothing else was touched.
+    ------------------------------------------------------- -->
+    <script>
+        /* ------------------------------------------------------- 
+        Matric-number → button colour
+        Replace the matric value below with your own number.
+        ------------------------------------------------------- */
+        const matric = "UJ/NS/2024/0157"; // <-- CHANGE THIS TO YOUR MAT. NO.
+
+        /* CHANGE NOTHING BEYOND THIS POINT - CHANGE NOTHING BEYOND THIS POINT */
+        function hashString(str) {
+            let hash = 0;
+            for (let i = 0; i < str.length; i++) {
+                hash = (hash * 31 + str.charCodeAt(i)) >>> 0;
+            }
+            return hash;
+        }
+
+        // Normalise input
+        const normalised = matric.trim().toUpperCase();
+
+        // Map the hash to a hue value between 0 and 359 degrees
+        const hue = hashString(normalised) % 360;
+
+        // Build an HSL colour: fixed saturation & lightness, varying hue
+        const buttonColour = `hsl(${hue}, 65%, 45%)`;
+
+        // Apply the colour to the Send Email button
+        document.getElementById("send-btn").style.background = buttonColour;
+    </script>
+
+</body>
+
+</html>
